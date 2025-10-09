@@ -18,6 +18,17 @@
             touch-action: manipulation;
              background: linear-gradient(135deg, #f9a8d4, #f3e8ff);
         }
+        audio {
+      display: none; /* hide the audio controls */
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 🎶 Background Music -->
+  <audio autoplay loop>
+    <source src="Anni.mp3" type="audio/mpeg">
+  </audio>
 
         #app {
             position: relative;
@@ -165,14 +176,6 @@
             height: 100%;
             z-index: 1;
         }
-    </style>
-</head>
-<body>
-<audio controls autoplay>
-  <source src="Anni.mp3"> Type="audio/mpeg"
-</audio>
-</body>
-</html>
   
     <div id="app">
         <div id="canvas-container"></div>
@@ -487,6 +490,7 @@
 
 
 </html>
+
 
 
 
